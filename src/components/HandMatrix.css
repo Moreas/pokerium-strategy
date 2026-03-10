@@ -1,40 +1,40 @@
 :root {
-  /* Light Theme Variables */
-  --light-page-bg-color: #FFFFFF;
-  --light-paper-bg-color: #F7F7F7;
-  --light-accent-color: #D2B48C;
-  --light-accent-contrast-text-color: #5D4037;
-  --light-text-color: #1A1A1A;
-  --light-text-secondary-color: #555555;
-  --light-button-hover-bg-color: #C19A6B;
-  --light-border-color: #DCDCDC;
-  --light-header-bg-color: #FAFAFA;
-  --light-grid-color: #EAEAEA;
-  --light-tick-color: #555555;
+  /* Light Theme Variables - Pokerium Colors */
+  --light-page-bg-color: #E6DFD6;
+  --light-paper-bg-color: #F9FAFB;
+  --light-accent-color: #B96F4D;
+  --light-accent-contrast-text-color: #F9FAFB;
+  --light-text-color: #5E4728;
+  --light-text-secondary-color: #8B7355;
+  --light-button-hover-bg-color: #9A5A3D;
+  --light-border-color: rgba(94, 71, 40, 0.2);
+  --light-header-bg-color: #F9FAFB;
+  --light-grid-color: rgba(94, 71, 40, 0.15);
+  --light-tick-color: #8B7355;
 
-  /* Dark Theme Variables */
-  --dark-page-bg-color: #0F0F0F;
-  --dark-paper-bg-color: #1A1D21;
-  --dark-accent-color: #DDB892;
-  --dark-accent-contrast-text-color: #2E1A0F;
-  --dark-text-color: #E0E0E0;
-  --dark-text-secondary-color: #A0AEC0;
-  --dark-button-hover-bg-color: #E6CCB2;
-  --dark-border-color: #2C3138;
-  --dark-header-bg-color: #161616;
-  --dark-grid-color: #2C3138;
-  --dark-tick-color: #A0AEC0;
+  /* Dark Theme Variables - Pokerium Dark */
+  --dark-page-bg-color: #1A1410;
+  --dark-paper-bg-color: #2D241C;
+  --dark-accent-color: #B96F4D;
+  --dark-accent-contrast-text-color: #F9FAFB;
+  --dark-text-color: #E6DFD6;
+  --dark-text-secondary-color: #A89580;
+  --dark-button-hover-bg-color: #9A5A3D;
+  --dark-border-color: rgba(185, 111, 77, 0.3);
+  --dark-header-bg-color: #251D16;
+  --dark-grid-color: rgba(185, 111, 77, 0.2);
+  --dark-tick-color: #A89580;
 
-  /* Hand Type Colors - Pastel Brown/Beige Family */
+  /* Hand Type Colors - Pokerium Brown/Beige Family */
   --light-pocket-pair-bg: #F5E6D3;
-  --light-pocket-pair-border: #D2B48C;
-  --light-suited-bg: #F0E68C;
-  --light-offsuit-bg: #E6E6FA;
-  
-  --dark-pocket-pair-bg: #3E2723;
-  --dark-pocket-pair-border: #8D6E63;
-  --dark-suited-bg: #33302E;
-  --dark-offsuit-bg: #2E2E3E;
+  --light-pocket-pair-border: #B96F4D;
+  --light-suited-bg: #E8DFD0;
+  --light-offsuit-bg: #F0EBE4;
+
+  --dark-pocket-pair-bg: #3D2F1A;
+  --dark-pocket-pair-border: #B96F4D;
+  --dark-suited-bg: #2D261E;
+  --dark-offsuit-bg: #262320;
 }
 
 /* Theme application */
@@ -57,7 +57,7 @@
   min-height: 100vh;
   background-color: var(--page-bg-color);
   color: var(--text-color);
-  font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
   display: flex;
   flex-direction: column;
 }
@@ -575,7 +575,7 @@
   border: 1px solid var(--border-color);
   border-radius: 4px;
   padding: 12px;
-  font-family: 'Montserrat', monospace;
+  font-family: 'Inter', monospace;
   font-size: 13px;
   line-height: 1.5;
   color: var(--text-color);
@@ -719,13 +719,13 @@
 body.light-theme {
   background-color: var(--light-page-bg-color);
   color: var(--light-text-color);
-  font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
 }
 
 body.dark-theme {
   background-color: var(--dark-page-bg-color);
   color: var(--dark-text-color);
-  font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
 }
 
 /* Save/Load buttons */
@@ -803,7 +803,7 @@ body.dark-theme {
 }
 
 .preview-notation {
-  font-family: 'Montserrat', monospace;
+  font-family: 'Inter', monospace;
   font-size: 14px;
   color: var(--text-color);
   word-wrap: break-word;
@@ -861,7 +861,7 @@ body.dark-theme {
 }
 
 .range-notation {
-  font-family: 'Montserrat', monospace;
+  font-family: 'Inter', monospace;
   font-size: 12px;
   color: var(--text-secondary-color);
   margin-bottom: 4px;

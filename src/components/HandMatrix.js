@@ -833,7 +833,7 @@ const HandMatrix = () => {
         onClick={toggleTheme}
         title={`Switch to ${isDarkTheme ? 'light' : 'dark'} theme`}
       >
-        {isDarkTheme ? '☀️ Light' : '🌙 Dark'}
+        {isDarkTheme ? 'Light Mode' : 'Dark Mode'}
       </button>
       
       <div className="matrix-header">
